@@ -1,35 +1,9 @@
 ---
+# Only the main Sass file needs front matter (the dashes are enough)
 search: false
 ---
 
 @charset "utf-8";
 
-// ===== 纯抹茶绿配色变量 =====
-$primary-color: #7d9b76;        // 主抹茶绿
-$link-color: #6b8b6b;           // 链接深抹茶
-$link-color-hover: #4f6d4f;     // 悬停更深
-$text-color: #1e3b1e;           // 正文：深抹茶绿（原来灰色已换）
-$muted-text-color: #5a7a5a;     // 次要文字：中等抹茶绿
-$background-color: #f7f9f6;     // 背景淡绿（保留）
-$border-color: #dce4d7;         // 边框浅绿
-
-// 不导入皮肤，避免覆盖
-// @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
-
-@import "minimal-mistakes";
-@import "custom";
-
-/* ==========================================
-   自定义视觉样式
-   ========================================== */
-
-/* 主页文章标题链接（改为深灰绿，配合浅色卡片背景） */
-.archive__item-title a {
-  color: #3b4a3b !important;
-}
-.archive__item-title a:hover {
-  color: #7d9b76 !important;
-}
-
-/* 如果之前创建过 _sass/custom.scss，可以继续保留，
-   在这里加一行导入即可：@import "custom"; */
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
+@import "minimal-mistakes"; // main partials
